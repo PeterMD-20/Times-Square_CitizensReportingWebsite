@@ -19,6 +19,14 @@
     font-weight: bolder;
 }
 
+#site-navigation .btn-outline-dark:hover,
+#site-navigation .btn-outline-dark:active,
+#site-navigation .btn-outline-dark:focus-visible {
+    background-color: red;
+    color: #fff;
+    border-color: red;
+}
+
 #logo {
     width: 40px;
     height: 40px;

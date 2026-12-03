@@ -48,8 +48,13 @@ function showReport(report) {
   items.forEach((item, i) => {
     item.classList.toggle('pending', i > stage);
   });
-  document.getElementById('result-status').textContent =
-    items[stage].querySelector('h4').textContent;
+  const badge = document.getElementById('result-status');
+badge.textContent = items[stage].querySelector('h4').textContent;
+
+// Change the badge color depending on the stage
+badge.classList.remove('submitted', 'resolved');
+if (stage === 0) badge.classList.add('submitted');
+if (stage === items.length - 1) badge.classList.add('resolved');
 
   errorBox.classList.add('d-none');
   resultCard.classList.remove('d-none');

@@ -7,17 +7,18 @@
     padding-bottom: 10px;
     padding-top: 15px;
 
-    background-image: url(../assets/SM2.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+                      url(../assets/SM2.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed;
 }
 
 @media (min-width: 768px) {
     #Login-Registration-Section {
         padding-bottom: 100px;
         padding-top: 150px;
+        background-attachment: fixed;
     }
 }
 
@@ -37,12 +38,12 @@
 }
 
 .login-registration-box {
-    /* border: 10px solid; */
     margin: 20px 20px;
     padding: 20px;
     border-radius: 10px;
     border-color: rgb(69, 161, 242);
     background-color: white;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
 }
 
 #prompt {
@@ -63,21 +64,34 @@
     font-size: 15px;
     border-radius: 10px;
     font-weight: bold;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+#Login-Registration-Section .btn:hover {
+    background-color: #c40000;
+    transform: translateY(-2px);
 }
 
 #Login-Registration-Section .text-Box {
     border-radius: 5px;
     background-color: rgb(235, 235, 235);
-    border: transparent;
-    margin-bottom: 4px;
-    padding: 2px;
+    border: 2px solid transparent;
+    margin-bottom: 10px;
+    padding: 6px 10px;
     font-size: 18px;
-    width: 80%;
+    width: 100%;
+}
+
+#Login-Registration-Section .text-Box:focus {
+    outline: none;
+    border-color: red;
+    background-color: white;
 }
 
 .signup-Message {
-    font-size: 70px;
+    font-size: clamp(40px, 8vw, 70px);
     font-weight: bold;
     color: white;
     text-align: center;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
 }

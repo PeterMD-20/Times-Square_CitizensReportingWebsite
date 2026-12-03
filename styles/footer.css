@@ -1,13 +1,10 @@
 .site-footer {
   background: black;
-  color: #59635e;
-  font-size: 0.85rem;
   color: white;
+  font-size: 0.85rem;
   height: auto;
 }
 
 .footer-copyright {
-  color: var(--ink);
   font-weight: 600;
 }
-

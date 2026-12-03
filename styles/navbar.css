@@ -1,7 +1,7 @@
 .navbar {
   min-height: 10px;
-  /* background-color: rgb(69, 161, 242); */
   border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 #site-navigation {
@@ -12,11 +12,24 @@
 
 #site-navigation .btn {
     background-color: white;
-    padding: 3px;
+    padding: 3px 10px;
     border-radius: 10px;
     color: black;
     text-decoration: none;
     font-weight: bolder;
+    transition: color 0.2s, background-color 0.2s;
+}
+
+#site-navigation .btn:hover {
+    color: red;
+    background-color: #f1f1f1;
+}
+
+/* Highlights the page you're currently on */
+#site-navigation .btn[aria-current="page"]:not(.btn-outline-dark) {
+    color: red;
+    border-bottom: 3px solid red;
+    border-radius: 10px 10px 0 0;
 }
 
 #site-navigation .btn-outline-dark:hover,
@@ -31,6 +44,7 @@
     width: 40px;
     height: 40px;
     margin-left: 20px;
+    object-fit: contain;
 }
 
 @media (min-width: 768px) {
